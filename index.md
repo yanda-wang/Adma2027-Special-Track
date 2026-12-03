@@ -6,8 +6,8 @@ layout: default
 
 ## Call for Papers
 
-We invite submissions for our upcoming Special Session on Intelligent Analytics for Healthcare and Biomedicine at [The 22nd International Conference on
-Advanced Data Mining and Applications 2026](https://adma2026.github.io/)
+We invite submissions for our upcoming Special Session on Intelligent Analytics for Healthcare and Biomedicine at [The 23rd International Conference on
+Advanced Data Mining and Applications 2027](https://adma2027.github.io/)
 
 ## Background
 
@@ -58,8 +58,7 @@ The special session on Intelligent Analytics for Healthcare and Biomedicine invi
 
 
 ## Submission Guidline
-
-Authors are invited to submit original research papers through the [CMT Submission System](https://cmt3.research.microsoft.com/ADMA2026). When submitting your manuscript: 
+Authors are invited to submit original research papers through the [CMT Submission System](https://cmt3.research.microsoft.com/ADMA2027). When submitting your manuscript: 
 - Please choose the "Special Session" option and select the area "Intelligent Analytics for Healthcare and Biomedicine".
 
 ## Formatting Guidelines
@@ -81,13 +80,11 @@ For the template and detailed instructions, please refer to [Springer's Author I
 
 | Item | Date |
 |---|---:|
-| Paper Submission Deadline | June 26, 2026 |
-| Notification | August 3, 2026 |
-| Camera-Ready Due | August 17, 2026 |
+| Paper Submission Deadline | June 5, 2027 |
+| Notification | August 4, 2027 |
+| Camera-Ready Due | August 12, 2027 |
 
 ## Session Chairs
-- Dr Weitong Chen, Adelaide University, weitong.chen@adelaide.edu.au
-- Associate Professor Xinpei Wang, Shandong University, wangxinpei@sdu.edu.cn
 - Dr Yanda Wang, Nanjing Normal University, yandawang@nnu.edu.cn
 
 ## Acknowledgement
